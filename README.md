@@ -18,6 +18,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.locomalito.abbayedesmorts
 - https://github.com/flathub/com.snes9x.Snes9x
 - https://github.com/flathub/com.zandronum.Zandronum
+- https://github.com/flathub/dev.jamiethalacker.window_painter
 - https://github.com/flathub/dk.tangramgames.mrrescue
 - https://github.com/flathub/eu.planete_kraus.Tarot
 - https://github.com/flathub/io.github.diegoivan.GaticTacToe
