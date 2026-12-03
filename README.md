@@ -60,6 +60,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.gnome.Tali
 - https://github.com/flathub/org.gnome.Taquin
 - https://github.com/flathub/org.imitationpickles.barbie
+- https://github.com/flathub/org.ioquake3.ioquake3
 - https://github.com/flathub/org.libretrainsim.Libre-TrainSim
 - https://github.com/flathub/org.tuxfamily.XMoto
 - https://github.com/flathub/uk.co._69_studios.kublit
