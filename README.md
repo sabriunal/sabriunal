@@ -71,6 +71,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 ### Sound and Video
 
 - https://github.com/flathub/ca.littlesvr.asunder
+- https://github.com/flathub/ch.x29a.playitslowly
 - https://github.com/flathub/com.github.alainm23.byte
 - https://github.com/flathub/com.github.artemanufrij.playmymusic
 - https://github.com/flathub/com.github.artemanufrij.playmyvideos
