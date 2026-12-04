@@ -68,7 +68,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/vet.rsc.OpenRSC.Launcher
 - https://github.com/flathub/xyz.aguno.CubeTimer
 
-### Sound and Video
+### Audio & Video
 
 - https://github.com/flathub/ca.littlesvr.asunder
 - https://github.com/flathub/ch.x29a.playitslowly
@@ -88,19 +88,30 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.exaile.Exaile
 - https://github.com/flathub/org.pulseaudio.pavucontrol
 
-### Miscellaneous 
+### Education
+
+- https://github.com/flathub/org.xiphos.Xiphos
+- https://github.com/flathub/org.geogebra.GeoGebra
+
+### Developer Tools
 
 - https://github.com/flathub/app.devsuite.Ptyxis
 - https://github.com/flathub/app.devsuite.Schemes
+- https://github.com/flathub/com.notepadqq.Notepadqq
+- https://github.com/flathub/com.github.artemanufrij.regextester
+- https://github.com/flathub/com.github.marktext.marktext
+- https://github.com/flathub/org.gabmus.notorious
+- https://github.com/flathub/org.gnome.dspy
+- https://github.com/flathub/org.gnome.meld
+
+### Miscellaneous 
+
 - https://github.com/flathub/com.chez.GrafX2
 - https://github.com/flathub/com.neatdecisions.Detwinner
-- https://github.com/flathub/com.notepadqq.Notepadqq
 - https://github.com/flathub/com.sigil_ebook.Sigil
-- https://github.com/flathub/com.github.artemanufrij.regextester
 - https://github.com/flathub/com.github.huluti.Coulr
 - https://github.com/flathub/com.github.gpuvis.Gpuvis
 - https://github.com/flathub/com.github.maoschanz.DynamicWallpaperEditor
-- https://github.com/flathub/com.github.marktext.marktext
 - https://github.com/flathub/com.github.muriloventuroso.pdftricks
 - https://github.com/flathub/com.github.raibtoffoletto.litteris
 - https://github.com/flathub/com.github.tenderowl.frog
@@ -118,17 +129,12 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/net.sourceforge.Klavaro
 - https://github.com/flathub/net.sourceforge.mcomix
 - https://github.com/flathub/org.gabmus.hydrapaper
-- https://github.com/flathub/org.gabmus.notorious
 - https://github.com/flathub/org.gabmus.swatch
 - https://github.com/flathub/org.gabmus.whatip
 - https://github.com/flathub/org.gahshomar.Gahshomar
-- https://github.com/flathub/org.geogebra.GeoGebra
-- https://github.com/flathub/org.gnome.dspy
 - https://github.com/flathub/org.gnome.Genius
 - https://github.com/flathub/org.gnome.gitlab.powimod.aion-task
 - https://github.com/flathub/org.gnome.gThumb
-- https://github.com/flathub/org.gnome.meld
-- https://github.com/flathub/org.xiphos.Xiphos
 - https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
 - https://github.com/flathub/uk.org.zint.zint-qt
 
