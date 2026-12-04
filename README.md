@@ -128,6 +128,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.gnome.gitlab.powimod.aion-task
 - https://github.com/flathub/org.gnome.gThumb
 - https://github.com/flathub/org.gnome.meld
+- https://github.com/flathub/org.xiphos.Xiphos
 - https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
 - https://github.com/flathub/uk.org.zint.zint-qt
 
