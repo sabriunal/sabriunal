@@ -135,6 +135,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/io.github.diegoivanme.flowtime
 - https://github.com/flathub/io.github.kelvinnovais.Kasasa
 - https://github.com/flathub/io.github.shundhammer.qdirstat
+- https://github.com/flathub/io.github.weclaw1.ScoreTracker
 - https://github.com/flathub/net.carrotindustries.usbkvm
 - https://github.com/flathub/net.oz9aec.Gpredict
 - https://github.com/flathub/net.sourceforge.Klavaro
