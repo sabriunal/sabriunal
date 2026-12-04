@@ -102,6 +102,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.gnome.dspy
 - https://github.com/flathub/org.gnome.meld
 - https://github.com/flathub/de._0x539.gobby
+- https://github.com/flathub/net.bartkessels.getit
 
 ### Utility
 
