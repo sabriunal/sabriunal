@@ -122,6 +122,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.huluti.Coulr
 - https://github.com/flathub/com.github.gpuvis.Gpuvis
 - https://github.com/flathub/com.github.weclaw1.ImageRoll
+- https://github.com/flathub/org.gnome.frogr
 
 ### Network
 
