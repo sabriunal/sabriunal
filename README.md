@@ -101,27 +101,39 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.gabmus.notorious
 - https://github.com/flathub/org.gnome.dspy
 - https://github.com/flathub/org.gnome.meld
+- https://github.com/flathub/de._0x539.gobby
 
-### Miscellaneous 
+### Utility
 
-- https://github.com/flathub/com.chez.GrafX2
 - https://github.com/flathub/com.neatdecisions.Detwinner
-- https://github.com/flathub/com.sigil_ebook.Sigil
-- https://github.com/flathub/com.github.huluti.Coulr
-- https://github.com/flathub/com.github.gpuvis.Gpuvis
 - https://github.com/flathub/com.github.maoschanz.DynamicWallpaperEditor
 - https://github.com/flathub/com.github.muriloventuroso.pdftricks
 - https://github.com/flathub/com.github.raibtoffoletto.litteris
 - https://github.com/flathub/com.github.tenderowl.frog
-- https://github.com/flathub/com.transmissionbt.Transmission
-- https://github.com/flathub/de._0x539.gobby
 - https://github.com/flathub/io.github.Cookiiieee.WSelector
+
+### Office
+
+- https://github.com/flathub/com.sigil_ebook.Sigil
+
+### Graphics
+
+- https://github.com/flathub/com.chez.GrafX2
+- https://github.com/flathub/com.github.huluti.Coulr
+- https://github.com/flathub/com.github.gpuvis.Gpuvis
+
+### Network
+
+- https://github.com/flathub/com.transmissionbt.Transmission
+- https://github.com/flathub/im.srain.Srain
+
+### Miscellaneous 
+
 - https://github.com/flathub/io.github.ciromattia.kcc
 - https://github.com/flathub/io.github.dgsasha.Remembrance
 - https://github.com/flathub/io.github.diegoivanme.flowtime
 - https://github.com/flathub/io.github.kelvinnovais.Kasasa
 - https://github.com/flathub/io.github.shundhammer.qdirstat
-- https://github.com/flathub/im.srain.Srain
 - https://github.com/flathub/net.carrotindustries.usbkvm
 - https://github.com/flathub/net.oz9aec.Gpredict
 - https://github.com/flathub/net.sourceforge.Klavaro
