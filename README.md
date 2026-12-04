@@ -2,8 +2,6 @@
 
 If you appreciate my work, [buy me a book :)](https://www.amazon.co.uk/hz/wishlist/ls/S58P9JEHP6UF)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sabriunal&show_icons=true&theme=shadow_green)
-
 I am also a maintainer/co-maintainer of the following repositories:
 
 ### Games
