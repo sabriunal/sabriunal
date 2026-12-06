@@ -21,6 +21,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - eu.planete_kraus.Tarot | [Github](https://github.com/flathub/eu.planete_kraus.Tarot) | [Flathub](https://flathub.org/en/apps/eu.planete_kraus.Tarot)
 - io.github.diegoivan.GaticTacToe | [Github](https://github.com/flathub/io.github.diegoivan.GaticTacToe) | [Flathub](https://flathub.org/en/apps/io.github.diegoivan.GaticTacToe)
 - io.github.ezQuake | [Github](https://github.com/flathub/io.github.ezQuake) | [Flathub](https://flathub.org/en/apps/io.github.ezQuake)
+- io.github.herve4m.Hexkudo | [Github](https://github.com/flathub/io.github.herve4m.Hexkudo) | [Flathub](https://flathub.org/en/apps/io.github.herve4m.Hexkudo)
 - io.github.hurricangame.hurrican | [Github](https://github.com/flathub/io.github.hurricangame.hurrican) | [Flathub](https://flathub.org/en/apps/io.github.hurricangame.hurrican)
 - io.github.lethal_guitar.RigelEngine | [Github](https://github.com/flathub/io.github.lethal_guitar.RigelEngine) | [Flathub](https://flathub.org/en/apps/io.github.lethal_guitar.RigelEngine)
 - io.github.naikari.Naikari | [Github](https://github.com/flathub/io.github.naikari.Naikari) | [Flathub](https://flathub.org/en/apps/io.github.naikari.Naikari)
