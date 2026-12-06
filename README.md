@@ -150,6 +150,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - org.gnome.Genius | [Github](https://github.com/flathub/org.gnome.Genius) | [Flathub](https://flathub.org/en/apps/org.gnome.Genius)
 - org.gnome.gitlab.powimod.aion-task | [Github](https://github.com/flathub/org.gnome.gitlab.powimod.aion-task) | [Flathub](https://flathub.org/en/apps/org.gnome.gitlab.powimod.aion-task)
 - org.gnome.gThumb | [Github](https://github.com/flathub/org.gnome.gThumb) | [Flathub](https://flathub.org/en/apps/org.gnome.gThumb)
+- ro.fxdata.taskmonitor.viewer | [Github](https://github.com/flathub/ro.fxdata.taskmonitor.viewer) | [Flathub](https://flathub.org/en/apps/ro.fxdata.taskmonitor.viewer)
 - uk.co.electronstudio.ComicReaderUltimate | [Github](https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate) | [Flathub](https://flathub.org/en/apps/uk.co.electronstudio.ComicReaderUltimate)
 - uk.org.zint.zint-qt | [Github](https://github.com/flathub/uk.org.zint.zint-qt) | [Flathub](https://flathub.org/en/apps/uk.org.zint.zint-qt)
 
