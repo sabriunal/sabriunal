@@ -91,6 +91,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 
 - https://github.com/flathub/org.xiphos.Xiphos
 - https://github.com/flathub/org.geogebra.GeoGebra
+- https://github.com/flathub/com.github.ojubaorg.Othman
 
 ### Developer Tools
 
