@@ -134,6 +134,8 @@ I am also a maintainer/co-maintainer of the following repositories:
 
 ### Miscellaneous 
 
+- https://github.com/flathub/cn.lceda.LCEDAPro
+- https://github.com/flathub/com.easyeda.EasyEDAPro
 - https://github.com/flathub/io.github.ciromattia.kcc
 - https://github.com/flathub/io.github.dgsasha.Remembrance
 - https://github.com/flathub/io.github.diegoivanme.flowtime
