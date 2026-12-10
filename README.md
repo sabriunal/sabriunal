@@ -89,28 +89,37 @@ I am also a maintainer/co-maintainer of the following repositories:
 
 ### Education
 
+- https://github.com/flathub/com.github.ojubaorg.Othman
+- https://github.com/flathub/net.oz9aec.Gpredict
+- https://github.com/flathub/net.sourceforge.Klavaro
 - https://github.com/flathub/org.xiphos.Xiphos
 - https://github.com/flathub/org.geogebra.GeoGebra
-- https://github.com/flathub/com.github.ojubaorg.Othman
+
 
 ### Developer Tools
 
 - https://github.com/flathub/app.devsuite.Ptyxis
 - https://github.com/flathub/app.devsuite.Schemes
-- https://github.com/flathub/com.notepadqq.Notepadqq
+- https://github.com/flathub/cn.lceda.LCEDAPro
+- https://github.com/flathub/de._0x539.gobby
+- https://github.com/flathub/com.easyeda.EasyEDAPro
 - https://github.com/flathub/com.github.artemanufrij.regextester
 - https://github.com/flathub/com.github.marktext.marktext
+- https://github.com/flathub/com.notepadqq.Notepadqq
+- https://github.com/flathub/net.bartkessels.getit
 - https://github.com/flathub/org.gabmus.notorious
 - https://github.com/flathub/org.gnome.dspy
 - https://github.com/flathub/org.gnome.meld
-- https://github.com/flathub/de._0x539.gobby
-- https://github.com/flathub/net.bartkessels.getit
+
+### Productivity
+
+- https://github.com/flathub/com.github.muriloventuroso.pdftricks
+- https://github.com/flathub/com.github.philip_scott.spice-up
 
 ### Utility
 
 - https://github.com/flathub/com.neatdecisions.Detwinner
 - https://github.com/flathub/com.github.maoschanz.DynamicWallpaperEditor
-- https://github.com/flathub/com.github.muriloventuroso.pdftricks
 - https://github.com/flathub/com.github.raibtoffoletto.litteris
 - https://github.com/flathub/com.github.tenderowl.frog
 - https://github.com/flathub/io.github.Cookiiieee.WSelector
@@ -125,7 +134,10 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.huluti.Coulr
 - https://github.com/flathub/com.github.gpuvis.Gpuvis
 - https://github.com/flathub/com.github.weclaw1.ImageRoll
+- https://github.com/flathub/io.sourceforge.Pixelitor
 - https://github.com/flathub/org.gnome.frogr
+- https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
+
 
 ### Network
 
@@ -134,8 +146,6 @@ I am also a maintainer/co-maintainer of the following repositories:
 
 ### Miscellaneous 
 
-- https://github.com/flathub/cn.lceda.LCEDAPro
-- https://github.com/flathub/com.easyeda.EasyEDAPro
 - https://github.com/flathub/io.github.ciromattia.kcc
 - https://github.com/flathub/io.github.dgsasha.Remembrance
 - https://github.com/flathub/io.github.diegoivanme.flowtime
@@ -143,8 +153,6 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/io.github.shundhammer.qdirstat
 - https://github.com/flathub/io.github.weclaw1.ScoreTracker
 - https://github.com/flathub/net.carrotindustries.usbkvm
-- https://github.com/flathub/net.oz9aec.Gpredict
-- https://github.com/flathub/net.sourceforge.Klavaro
 - https://github.com/flathub/net.sourceforge.mcomix
 - https://github.com/flathub/org.gabmus.hydrapaper
 - https://github.com/flathub/org.gabmus.swatch
@@ -154,11 +162,14 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.gnome.gitlab.powimod.aion-task
 - https://github.com/flathub/org.gnome.gThumb
 - https://github.com/flathub/ro.fxdata.taskmonitor.viewer
-- https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
 - https://github.com/flathub/uk.org.zint.zint-qt
 - https://github.com/flathub/fyi.zoey.TeX-Match
 - https://github.com/flathub/im.bernard.Funkcio
 - https://github.com/flathub/in.bharatkalluri.splash
+
+### Turkish Baklava
+- https://github.com/flathub/tr.gov.uyap.Editor
+- https://github.com/flathub/tr.gov.adalet.eimza-tray
   
 ### Other times:
 - https://github.com/orgs/flathub/repositories
