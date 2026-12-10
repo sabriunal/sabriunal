@@ -23,13 +23,14 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.atheme.audacious
 - https://github.com/flathub/org.exaile.Exaile
 - https://github.com/flathub/org.pulseaudio.pavucontrol
+- https://github.com/flathub/net.carrotindustries.usbkvm
+
 
 ### Developer Tools
 
 - https://github.com/flathub/app.devsuite.Ptyxis
 - https://github.com/flathub/app.devsuite.Schemes
 - https://github.com/flathub/cn.lceda.LCEDAPro
-- https://github.com/flathub/de._0x539.gobby
 - https://github.com/flathub/com.easyeda.EasyEDAPro
 - https://github.com/flathub/com.github.artemanufrij.regextester
 - https://github.com/flathub/com.github.marktext.marktext
@@ -120,6 +121,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.gnome.frogr
 - https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
 - https://github.com/flathub/org.gnome.gThumb
+- https://github.com/flathub/net.sourceforge.mcomix
 
 ### Networking
 
@@ -133,47 +135,49 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.muriloventuroso.pdftricks
 - https://github.com/flathub/com.github.philip_scott.spice-up
 - https://github.com/flathub/com.sigil_ebook.Sigil
+- https://github.com/flathub/io.github.dgsasha.Remembrance
+- https://github.com/flathub/io.github.diegoivanme.flowtime
+- https://github.com/flathub/org.gahshomar.Gahshomar
+
 
 ### Science
 
 ### System
 
+- https://github.com/flathub/io.github.shundhammer.qdirstat
+
 ### Utilities
 
 - https://github.com/flathub/com.neatdecisions.Detwinner
+- https://github.com/flathub/me.dusansimic.DynamicWallpaper
 - https://github.com/flathub/com.github.maoschanz.DynamicWallpaperEditor
 - https://github.com/flathub/com.github.raibtoffoletto.litteris
 - https://github.com/flathub/com.github.tenderowl.frog
+- https://github.com/flathub/de._0x539.gobby
 - https://github.com/flathub/dev.lasheen.qr
 - https://github.com/flathub/io.github.Cookiiieee.WSelector
+- https://github.com/flathub/io.github.ciromattia.kcc
 - https://github.com/flathub/com.github.dahenson.agenda
 - https://github.com/flathub/fyi.zoey.TeX-Match
 - https://github.com/flathub/org.gnome.gitlab.powimod.aion-task
 - https://github.com/flathub/org.gabmus.whatip
-
+- https://github.com/flathub/im.bernard.Funkcio
+- https://github.com/flathub/in.bharatkalluri.splash
+- https://github.com/flathub/ro.fxdata.taskmonitor.viewer
+- https://github.com/flathub/io.github.kelvinnovais.Kasasa
+- https://github.com/flathub/org.gabmus.hydrapaper
+- https://github.com/flathub/io.github.weclaw1.ScoreTracker
+- https://github.com/flathub/org.gabmus.swatch
 
 ### Miscellaneous 
 
-- https://github.com/flathub/io.github.ciromattia.kcc
-- https://github.com/flathub/io.github.dgsasha.Remembrance
-- https://github.com/flathub/io.github.diegoivanme.flowtime
-- https://github.com/flathub/io.github.kelvinnovais.Kasasa
-- https://github.com/flathub/io.github.shundhammer.qdirstat
-- https://github.com/flathub/io.github.weclaw1.ScoreTracker
-- https://github.com/flathub/net.carrotindustries.usbkvm
-- https://github.com/flathub/net.sourceforge.mcomix
-- https://github.com/flathub/org.gabmus.hydrapaper
-- https://github.com/flathub/org.gabmus.swatch
-- https://github.com/flathub/org.gahshomar.Gahshomar
 - https://github.com/flathub/org.gnome.Genius
-- https://github.com/flathub/ro.fxdata.taskmonitor.viewer
 - https://github.com/flathub/uk.org.zint.zint-qt
-- https://github.com/flathub/im.bernard.Funkcio
-- https://github.com/flathub/in.bharatkalluri.splash
 
 ### Turkish Baklava
 - https://github.com/flathub/tr.gov.uyap.Editor
 - https://github.com/flathub/tr.gov.adalet.eimza-tray
-  
+- https://github.com/flathub/tr.org.pardus.pen
+
 ### Other times:
 - https://github.com/orgs/flathub/repositories
