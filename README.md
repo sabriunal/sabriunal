@@ -4,6 +4,49 @@ If you appreciate my work, [buy me a book :)](https://www.amazon.co.uk/hz/wishli
 
 I am also a maintainer/co-maintainer of the following repositories:
 
+### Audio & Video
+
+- https://github.com/flathub/ca.littlesvr.asunder
+- https://github.com/flathub/ch.x29a.playitslowly
+- https://github.com/flathub/com.github.alainm23.byte
+- https://github.com/flathub/com.github.artemanufrij.playmymusic
+- https://github.com/flathub/com.github.artemanufrij.playmyvideos
+- https://github.com/flathub/com.github.childishgiant.mixer
+- https://github.com/flathub/com.github.Flacon
+- https://github.com/flathub/com.github.geigi.cozy
+- https://github.com/flathub/com.github.muriloventuroso.givemelyrics
+- https://github.com/flathub/com.github.naaando.lyrics
+- https://github.com/flathub/com.github.robertsanseries.ciano
+- https://github.com/flathub/com.ylsoftware.qmmp.Qmmp
+- https://github.com/flathub/io.github.pragha_music_player.pragha
+- https://github.com/flathub/net.sourceforge.GrandOrgue
+- https://github.com/flathub/org.atheme.audacious
+- https://github.com/flathub/org.exaile.Exaile
+- https://github.com/flathub/org.pulseaudio.pavucontrol
+
+### Developer Tools
+
+- https://github.com/flathub/app.devsuite.Ptyxis
+- https://github.com/flathub/app.devsuite.Schemes
+- https://github.com/flathub/cn.lceda.LCEDAPro
+- https://github.com/flathub/de._0x539.gobby
+- https://github.com/flathub/com.easyeda.EasyEDAPro
+- https://github.com/flathub/com.github.artemanufrij.regextester
+- https://github.com/flathub/com.github.marktext.marktext
+- https://github.com/flathub/com.notepadqq.Notepadqq
+- https://github.com/flathub/net.bartkessels.getit
+- https://github.com/flathub/org.gabmus.notorious
+- https://github.com/flathub/org.gnome.dspy
+- https://github.com/flathub/org.gnome.meld
+
+### Education
+
+- https://github.com/flathub/com.github.ojubaorg.Othman
+- https://github.com/flathub/net.oz9aec.Gpredict
+- https://github.com/flathub/net.sourceforge.Klavaro
+- https://github.com/flathub/org.xiphos.Xiphos
+- https://github.com/flathub/org.geogebra.GeoGebra
+
 ### Games
 
 - https://github.com/flathub/com.abagames.noiz2sa
@@ -67,68 +110,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/vet.rsc.OpenRSC.Launcher
 - https://github.com/flathub/xyz.aguno.CubeTimer
 
-### Audio & Video
-
-- https://github.com/flathub/ca.littlesvr.asunder
-- https://github.com/flathub/ch.x29a.playitslowly
-- https://github.com/flathub/com.github.alainm23.byte
-- https://github.com/flathub/com.github.artemanufrij.playmymusic
-- https://github.com/flathub/com.github.artemanufrij.playmyvideos
-- https://github.com/flathub/com.github.childishgiant.mixer
-- https://github.com/flathub/com.github.Flacon
-- https://github.com/flathub/com.github.geigi.cozy
-- https://github.com/flathub/com.github.muriloventuroso.givemelyrics
-- https://github.com/flathub/com.github.naaando.lyrics
-- https://github.com/flathub/com.github.robertsanseries.ciano
-- https://github.com/flathub/com.ylsoftware.qmmp.Qmmp
-- https://github.com/flathub/io.github.pragha_music_player.pragha
-- https://github.com/flathub/net.sourceforge.GrandOrgue
-- https://github.com/flathub/org.atheme.audacious
-- https://github.com/flathub/org.exaile.Exaile
-- https://github.com/flathub/org.pulseaudio.pavucontrol
-
-### Education
-
-- https://github.com/flathub/com.github.ojubaorg.Othman
-- https://github.com/flathub/net.oz9aec.Gpredict
-- https://github.com/flathub/net.sourceforge.Klavaro
-- https://github.com/flathub/org.xiphos.Xiphos
-- https://github.com/flathub/org.geogebra.GeoGebra
-
-
-### Developer Tools
-
-- https://github.com/flathub/app.devsuite.Ptyxis
-- https://github.com/flathub/app.devsuite.Schemes
-- https://github.com/flathub/cn.lceda.LCEDAPro
-- https://github.com/flathub/de._0x539.gobby
-- https://github.com/flathub/com.easyeda.EasyEDAPro
-- https://github.com/flathub/com.github.artemanufrij.regextester
-- https://github.com/flathub/com.github.marktext.marktext
-- https://github.com/flathub/com.notepadqq.Notepadqq
-- https://github.com/flathub/net.bartkessels.getit
-- https://github.com/flathub/org.gabmus.notorious
-- https://github.com/flathub/org.gnome.dspy
-- https://github.com/flathub/org.gnome.meld
-
-### Productivity
-
-- https://github.com/flathub/com.github.muriloventuroso.pdftricks
-- https://github.com/flathub/com.github.philip_scott.spice-up
-
-### Utility
-
-- https://github.com/flathub/com.neatdecisions.Detwinner
-- https://github.com/flathub/com.github.maoschanz.DynamicWallpaperEditor
-- https://github.com/flathub/com.github.raibtoffoletto.litteris
-- https://github.com/flathub/com.github.tenderowl.frog
-- https://github.com/flathub/io.github.Cookiiieee.WSelector
-
-### Office
-
-- https://github.com/flathub/com.sigil_ebook.Sigil
-
-### Graphics
+### Graphics & Photography
 
 - https://github.com/flathub/com.chez.GrafX2
 - https://github.com/flathub/com.github.huluti.Coulr
@@ -137,12 +119,38 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/io.sourceforge.Pixelitor
 - https://github.com/flathub/org.gnome.frogr
 - https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
+- https://github.com/flathub/org.gnome.gThumb
 
+### Networking
 
-### Network
-
+- https://github.com/flathub/com.ugetdm.uGet
 - https://github.com/flathub/com.transmissionbt.Transmission
 - https://github.com/flathub/im.srain.Srain
+- https://github.com/flathub/io.webtorrent.WebTorrent
+
+### Productivity
+
+- https://github.com/flathub/com.github.muriloventuroso.pdftricks
+- https://github.com/flathub/com.github.philip_scott.spice-up
+- https://github.com/flathub/com.sigil_ebook.Sigil
+
+### Science
+
+### System
+
+### Utilities
+
+- https://github.com/flathub/com.neatdecisions.Detwinner
+- https://github.com/flathub/com.github.maoschanz.DynamicWallpaperEditor
+- https://github.com/flathub/com.github.raibtoffoletto.litteris
+- https://github.com/flathub/com.github.tenderowl.frog
+- https://github.com/flathub/dev.lasheen.qr
+- https://github.com/flathub/io.github.Cookiiieee.WSelector
+- https://github.com/flathub/com.github.dahenson.agenda
+- https://github.com/flathub/fyi.zoey.TeX-Match
+- https://github.com/flathub/org.gnome.gitlab.powimod.aion-task
+- https://github.com/flathub/org.gabmus.whatip
+
 
 ### Miscellaneous 
 
@@ -156,14 +164,10 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/net.sourceforge.mcomix
 - https://github.com/flathub/org.gabmus.hydrapaper
 - https://github.com/flathub/org.gabmus.swatch
-- https://github.com/flathub/org.gabmus.whatip
 - https://github.com/flathub/org.gahshomar.Gahshomar
 - https://github.com/flathub/org.gnome.Genius
-- https://github.com/flathub/org.gnome.gitlab.powimod.aion-task
-- https://github.com/flathub/org.gnome.gThumb
 - https://github.com/flathub/ro.fxdata.taskmonitor.viewer
 - https://github.com/flathub/uk.org.zint.zint-qt
-- https://github.com/flathub/fyi.zoey.TeX-Match
 - https://github.com/flathub/im.bernard.Funkcio
 - https://github.com/flathub/in.bharatkalluri.splash
 
