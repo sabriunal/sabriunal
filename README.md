@@ -122,6 +122,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
 - https://github.com/flathub/org.gnome.gThumb
 - https://github.com/flathub/net.sourceforge.mcomix
+- https://github.com/flathub/uk.org.zint.zint-qt
 
 ### Networking
 
@@ -139,8 +140,9 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/io.github.diegoivanme.flowtime
 - https://github.com/flathub/org.gahshomar.Gahshomar
 
-
 ### Science
+
+- https://github.com/flathub/org.gnome.Genius
 
 ### System
 
@@ -169,15 +171,8 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/io.github.weclaw1.ScoreTracker
 - https://github.com/flathub/org.gabmus.swatch
 
-### Miscellaneous 
+### Turkish
 
-- https://github.com/flathub/org.gnome.Genius
-- https://github.com/flathub/uk.org.zint.zint-qt
-
-### Turkish Baklava
 - https://github.com/flathub/tr.gov.uyap.Editor
 - https://github.com/flathub/tr.gov.adalet.eimza-tray
 - https://github.com/flathub/tr.org.pardus.pen
-
-### Other times:
-- https://github.com/orgs/flathub/repositories
