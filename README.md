@@ -45,8 +45,8 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.ojubaorg.Othman
 - https://github.com/flathub/net.oz9aec.Gpredict
 - https://github.com/flathub/net.sourceforge.Klavaro
-- https://github.com/flathub/org.xiphos.Xiphos
 - https://github.com/flathub/org.geogebra.GeoGebra
+- https://github.com/flathub/org.xiphos.Xiphos
 
 ### Games
 
