@@ -119,6 +119,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.weclaw1.ImageRoll
 - https://github.com/flathub/io.sourceforge.Pixelitor
 - https://github.com/flathub/net.sourceforge.mcomix
+- https://github.com/flathub/org.entangle_photo.Manager
 - https://github.com/flathub/org.gnome.gThumb
 - https://github.com/flathub/org.gnome.frogr
 - https://github.com/flathub/uk.co.electronstudio.ComicReaderUltimate
