@@ -179,3 +179,9 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/tr.gov.adalet.eimza-tray
 - https://github.com/flathub/tr.gov.uyap.Editor
 - https://github.com/flathub/tr.org.pardus.pen
+
+### AI Slops
+_Not intended to be published on any software store. Just tests._
+
+- https://github.com/sabriunal/claude-four-in-a-row
+- https://github.com/sabriunal/claude-SwellFoop
