@@ -183,5 +183,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 ### AI Slops
 _Not intended to be published on any software store. Just tests._
 
+- https://github.com/sabriunal/claude-atomix
+- https://github.com/sabriunal/claude-five-or-more
 - https://github.com/sabriunal/claude-four-in-a-row
 - https://github.com/sabriunal/claude-SwellFoop
