@@ -186,4 +186,9 @@ _Not intended to be published on any software store. Just tests._
 - https://github.com/sabriunal/claude-atomix
 - https://github.com/sabriunal/claude-five-or-more
 - https://github.com/sabriunal/claude-four-in-a-row
+- https://github.com/sabriunal/claude-hitori
+- https://github.com/sabriunal/claude-klotski
 - https://github.com/sabriunal/claude-SwellFoop
+- https://github.com/sabriunal/claude-tali
+- https://github.com/sabriunal/claude-taquin
+- https://github.com/sabriunal/claude-tetravex
