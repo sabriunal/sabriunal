@@ -192,3 +192,7 @@ _Not intended to be published on any software store. Just tests._
 - https://github.com/sabriunal/claude-tali
 - https://github.com/sabriunal/claude-taquin
 - https://github.com/sabriunal/claude-tetravex
+
+### AI but not Slop
+- https://github.com/sabriunal/Sancar
+
