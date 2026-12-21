@@ -35,7 +35,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.artemanufrij.regextester
 - https://github.com/flathub/com.github.marktext.marktext
 - https://github.com/flathub/com.notepadqq.Notepadqq
-- ~~https://github.com/flathub/com.syntevo.SmartSynchronize (upstream will handle it from now)~~
+- ~~https://github.com/flathub/com.syntevo.SmartSynchronize~~ (upstream will handle it from now)
 - https://github.com/flathub/net.bartkessels.getit
 - https://github.com/flathub/org.gabmus.notorious
 - https://github.com/flathub/org.gnome.dspy
