@@ -131,6 +131,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.ugetdm.uGet
 - https://github.com/flathub/com.transmissionbt.Transmission
 - https://github.com/flathub/im.srain.Srain
+- https://github.com/flathub/io.github.helpseeker.Gyre
 - https://github.com/flathub/io.webtorrent.WebTorrent
 
 ### Productivity
