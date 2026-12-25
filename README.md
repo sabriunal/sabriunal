@@ -117,6 +117,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.chez.GrafX2
 - https://github.com/flathub/com.github.gpuvis.Gpuvis
 - https://github.com/flathub/com.github.huluti.Coulr
+- https://github.com/flathub/com.github.libresprite.LibreSprite
 - https://github.com/flathub/com.github.weclaw1.ImageRoll
 - https://github.com/flathub/io.sourceforge.Pixelitor
 - https://github.com/flathub/net.sourceforge.mcomix
