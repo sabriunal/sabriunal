@@ -35,7 +35,6 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.artemanufrij.regextester
 - https://github.com/flathub/com.github.marktext.marktext
 - https://github.com/flathub/com.notepadqq.Notepadqq
-- ~~https://github.com/flathub/com.syntevo.SmartSynchronize~~ (upstream will handle it from now)
 - https://github.com/flathub/net.bartkessels.getit
 - https://github.com/flathub/org.gabmus.notorious
 - https://github.com/flathub/org.gnome.dspy
@@ -55,10 +54,12 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.claudiocambra.brickbuster
 - https://github.com/flathub/com.djoffe.gnukem
 - https://github.com/flathub/com.donhopkins.Micropolis
+- https://github.com/flathub/com.frogatto.Frogatto
 - https://github.com/flathub/com.github.iortcw.iortcw
 - https://github.com/flathub/com.github.ryanakca.slingshot
 - https://github.com/flathub/com.holypangolin.Animatch
 - https://github.com/flathub/com.locomalito.abbayedesmorts
+- https://github.com/flathub/com.rq3.Reaction
 - https://github.com/flathub/com.snes9x.Snes9x
 - https://github.com/flathub/com.zandronum.Zandronum
 - https://github.com/flathub/dev.jamiethalacker.window_painter
@@ -73,6 +74,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/io.github.nokse22.ultimate-tic-tac-toe
 - https://github.com/flathub/io.sourceforge.pipewalker.PipeWalker
 - https://github.com/flathub/io.sourceforge.trigger_rally.TriggerRally
+- https://github.com/flathub/io.sourceforge.zaz
 - https://github.com/flathub/io.thp.numptyphysics
 - https://github.com/flathub/jp.yvt.OpenSpades
 - https://github.com/flathub/net.blockout.BlockOutII
@@ -93,6 +95,8 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/net.sourceforge.TuxFootball
 - https://github.com/flathub/net.supertuxkart.SuperTuxKart
 - https://github.com/flathub/net.tedomum.CapBattleship
+- https://github.com/flathub/org.asc_hq.ASC
+- https://github.com/flathub/org.bitfighter.Bitfighter
 - https://github.com/flathub/org.debian.TuxPuck
 - https://github.com/flathub/org.dhewm3.Dhewm3
 - https://github.com/flathub/org.frozen_bubble.frozen-bubble
@@ -107,6 +111,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/org.imitationpickles.barbie
 - https://github.com/flathub/org.ioquake3.ioquake3
 - https://github.com/flathub/org.libretrainsim.Libre-TrainSim
+- https://github.com/flathub/org.mattdm.icebreaker
 - https://github.com/flathub/org.tuxfamily.XMoto
 - https://github.com/flathub/uk.co._69_studios.kublit
 - https://github.com/flathub/vet.rsc.OpenRSC.Launcher
