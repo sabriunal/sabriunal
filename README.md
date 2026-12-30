@@ -8,7 +8,6 @@ I am also a maintainer/co-maintainer of the following repositories:
 
 - https://github.com/flathub/ca.littlesvr.asunder
 - https://github.com/flathub/ch.x29a.playitslowly
-- ~~https://github.com/flathub/com.github.alainm23.byte~~ (EOL)
 - https://github.com/flathub/com.github.artemanufrij.playmymusic
 - https://github.com/flathub/com.github.artemanufrij.playmyvideos
 - https://github.com/flathub/com.github.childishgiant.mixer
