@@ -147,6 +147,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/eu.scarpetta.PDFMixTool
 - https://github.com/flathub/io.github.dgsasha.Remembrance
 - https://github.com/flathub/io.github.diegoivanme.flowtime
+- https://github.com/flathub/me.mitya57.ReText
 - https://github.com/flathub/nl.euro_office.desktopeditors
 - https://github.com/flathub/org.gahshomar.Gahshomar
 
