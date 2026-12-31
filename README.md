@@ -144,6 +144,7 @@ I am also a maintainer/co-maintainer of the following repositories:
 - https://github.com/flathub/com.github.muriloventuroso.pdftricks
 - https://github.com/flathub/com.github.philip_scott.spice-up
 - https://github.com/flathub/com.sigil_ebook.Sigil
+- https://github.com/flathub/eu.scarpetta.PDFMixTool
 - https://github.com/flathub/io.github.dgsasha.Remembrance
 - https://github.com/flathub/io.github.diegoivanme.flowtime
 - https://github.com/flathub/nl.euro_office.desktopeditors
